@@ -25,3 +25,30 @@
 #container a {
   text-decoration: none;
 }
+
+.input1 {
+  font-size: 16px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-left: none;
+  border-right: none;
+  border-top: none;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 40%;
+  height: 40px;
+  box-sizing: border-box;
+
+  display: block;     
+  margin: 0 auto;    
+}
+.h1 {
+  text-align: center; 
+}
+.buntao{
+  display: block;
+  margin: 30px auto 0 auto;         /* centraliza horizontal */
+  width: 200px;           /* largura fixa */
+  border-radius: 12px;   
+
+}
